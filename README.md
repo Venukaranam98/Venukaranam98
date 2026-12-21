@@ -11,9 +11,9 @@ and AI-powered applications using Python and FastAPI.
 
 ![Skills](https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git,github,githubactions,postman,react,js&perline=6)
 
-**Backend:** Python, FastAPI, SQLAlchemy, Celery, Pydantic
+**Backend:** Python, FastAPI, Celery, Pydantic
 
-**Databases:** PostgreSQL, Redis, MongoDB, ChromaDB
+**Databases & ORM:** PostgreSQL, SQLAlchemy, Redis, MongoDB, ChromaDB
 
 **Tools & DevOps:** Docker, Git, GitHub Actions, Pytest, Postman
 
