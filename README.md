@@ -5,9 +5,7 @@
 Focused on building reliable backend systems, secure REST APIs,
 and AI-powered applications using Python and FastAPI.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-DAA520?style=for-the-badge)](https://karanam-venugopal.pages.dev/)
-[![Resume](https://img.shields.io/badge/Resume-DAA520?style=for-the-badge)](https://karanam-venugopal.pages.dev/Karanam_Venugopal_Resume.pdf)
-[![Email](https://img.shields.io/badge/Email-DAA520?style=for-the-badge)](https://mail.google.com/mail/?view=cm&fs=1&to=venukaranam98145%40gmail.com)
+[Portfolio](https://karanam-venugopal.pages.dev/) · [Resume](https://karanam-venugopal.pages.dev/Karanam_Venugopal_Resume.pdf) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=venukaranam98145%40gmail.com)
 
 ## Technical Expertise
 
