@@ -22,14 +22,15 @@ and AI-powered applications using Python and FastAPI.
 ## Featured Projects
 
 ### E-Kart
-Full-stack e-commerce platform featuring secure authentication,
-Redis caching, idempotency and payment integration.
+Full-stack e-commerce platform featuring **JWT authentication**,
+**Redis caching**, **idempotency**, and **Razorpay integration**.
 
 [Live Demo](https://e-kart-frontend.pages.dev/login) · [API Docs](https://e-kart-backend-qyf8.onrender.com/docs)
 
 ### PDF Insight API
-AI-powered document question answering using RAG,
-semantic search and LLM integration.
+AI-powered document question answering using
+**Retrieval-Augmented Generation (RAG)**, **semantic search**,
+and **LLM integration**.
 
 [Live Demo](https://pdf-insight-api-1.onrender.com/) · [API Docs](https://pdf-insight-api-1.onrender.com/docs)
 
