@@ -7,16 +7,6 @@ and AI-powered applications using Python and FastAPI.
 
 [Portfolio](https://karanam-venugopal.pages.dev/) · [Resume](https://karanam-venugopal.pages.dev/Karanam_Venugopal_Resume.pdf) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=venukaranam98145%40gmail.com)
 
-## Technical Expertise
-
-- RESTful API development and JWT authentication
-- Database design and ORM integration
-- Redis caching and rate limiting
-- Idempotent API design
-- Background tasks and asynchronous task processing
-- Containerization, API testing and CI/CD
-- Retrieval-Augmented Generation (RAG) and LLM integration
-
 ## Tech Stack
 
 ![Skills](https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git,github,githubactions,postman,react,js&perline=6)
